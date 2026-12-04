@@ -1,0 +1,8 @@
+pandas
+numpy
+plotly
+openpyxl
+google-genai
+python-dotenv
+starlette
+python-multipart

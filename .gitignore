@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+uploads/
+reports/
+.vercel/
+frontend/node_modules/
+frontend/dist/
